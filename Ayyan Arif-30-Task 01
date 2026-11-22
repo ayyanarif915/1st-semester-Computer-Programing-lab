@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int a;
+    int b;
+
+    //taking number from user
+    cout<<"enter first number";
+    cin>>a;
+    cout<<"enter second number";
+    cin>>b;
+    cout<<"remainder="<<a%b<<endl;
+    cout<<"average="<<(a+b)/2<<endl;
+    cout<<"square="<<a*a<<endl;
+    cout<<"square="<<b*b<<endl;
+    return 0;
+        
+}
